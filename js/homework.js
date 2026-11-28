@@ -947,13 +947,13 @@ function showSourceButtons(
         onclick="playVideo(
           '${escapeAttr(links.mega)}',
           '${escapeAttr(pageName)}',
-          'mega'
+          'الشرح'
         )"
       >
 
         <i class="fas fa-play"></i>
 
-        Mega
+        الشرح
 
       </button>
 
@@ -997,13 +997,13 @@ function showSourceButtons(
         onclick="playVideo(
           '${escapeAttr(links.pcloud)}',
           '${escapeAttr(pageName)}',
-          'pcloud'
+          'الواجب'
         )"
       >
 
         <i class="fas fa-cloud"></i>
 
-        pCloud
+        الواجب
 
       </button>
 
